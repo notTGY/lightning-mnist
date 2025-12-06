@@ -21,3 +21,4 @@ uv run test.py <Best path from trainer.py>
 uvx tensorboard --bind_all  --logdir . 
 ```
 
+![tensorboard](./tensorboard.png)
